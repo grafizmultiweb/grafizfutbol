@@ -1,0 +1,2229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title> Grafiz Futbol - Liga México </title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="img/icono.png" rel="icon"> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+</head>
+ 
+
+<body>
+
+  <!-------------------------------------- MENU  -------------------------------------->
+
+ <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="https://grafizmultiweb.github.io/grafizfutbol/index.html">
+            <img src="img/icono.png" alt="wikilogo" > 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    EXPLORA
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/index.html">Inicio</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/portadas.html">Portadas</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/blog.html">Blog</a></li>
+                </ul>
+            </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        LIGAS
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-esp.html">La Liga</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ale.html">Bundesliga</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ing.html">Premier League</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-fra.html">Ligue 1</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ita.html">Serie A</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-uefa.html">Ligas UEFA</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga.conmebol.html">Ligas CONMEBOL</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-concacaf.html">Ligas CONCACAF</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-afc.html">Ligas AFC</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-caf.html">Ligas CAF</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ofc.html">Ligas OFC</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    COPAS
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-esp.html">Copa del Rey</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ale.html">DFB Pokal</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ing.html">FA CUP</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ing-2.html">Carabao Cup</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-fra.html">Coupé de France</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ita.html">Coppa Italia</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-uefa.html">Copas UEFA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-conmebol.html">Copas CONMEBOL</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-concacaf.html">Copas CONCACAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-afc.html">Copas AFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-caf.html">Copas CAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ofc.html">Copas OFC</a></li>
+                  </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    SUPERCOPAS
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-esp.html">Super Copa ESP</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ale.html">Super Copa ALE</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ing.html">Super Copa ING</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-fra.html">Super Copa FRA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ita.html">Super Copa ITA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-uefa.html">Super Copa UEFA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-conmebol.html">Super Copa CONMEBOL</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-concacaf.html">Super Copa CONCACAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-afc.html">Super Copa AFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-caf.html">Super Copa CAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ofc.html">Super Copa OFC</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    INTERNACIONAL
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-league.html">Champions League</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/europa-league.html">Europa League</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/conference-league.html">Conference League</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-europa.html">Super Copa Europa</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/libertadores.html">Libertadores</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-concacaf.html">Champions CONCACAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-afc.html">Champions AFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-caf.html">Champions CAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-ofc.html">Champions OFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/mundial-clubes.html">Mundial de Clubes</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-intercontinental.html">Copa Intercontinental </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-grobal-naciones.html">Copa Grobal Naciones</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    SELECCIÓN
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eurocopa.html">Eurocopa </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/nations-league.html">Nations League UEFA </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-america.html">Copa America </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-oro.html">Copa Oro  </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-africana-naciones.html">Copa Africana Naciones</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-asiatica.html">Copa Asiatica </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-oceania.html">Copa OFC </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eliminatorias-mundial.html">Copa Mundial </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eliminatorias-mundial.html">Eliminatorias Mundial </a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Otros...
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/temporadas.html">TEMPORADAS </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/premios.html">PREMIOS </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/fichajes.html">FICHAJES </a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/uniformes.html">UNIFORMES</a></li>
+                </ul>
+              </li>
+  
+            </ul>
+            <form class="d-flex" role="search" id="searchForm">
+              <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Buscar">
+              <button class="btn btn-outline-success" type="button" onclick="redirectToPage()">Buscar</button>
+          </form>
+          <script>
+            function redirectToPage() {
+                window.location.href = 'https://grafizmultiweb.github.io/grafizfutbol/buscador.html';
+            }
+            document.getElementById('searchForm').addEventListener('click', function() {
+                window.location.href = 'https://grafizmultiweb.github.io/grafizfutbol/buscador.html';
+            });
+        </script>
+        </div>
+    </div>
+   </nav> <br>
+
+  <div class="fondo">
+    
+    <div class="layout-wrapper">
+
+        <!-------------------------------------- CONTENIDO-TABLA -------------------------------------->
+        <div class="tabla-container1">
+            <div class="bloque-title"> Liga MX </div>
+      
+            <img class="imagen-superior" src="https://i.ibb.co/MkLLYMtv/mexico-liga.png" alt="imagen">
+  
+            <div class="bloque-title">Datos</div>
+            <div class="fila">
+              <span>Sede</span>
+              <span>
+                <img class="mini-img" src="https://i.ibb.co/TTGy51S/mexico.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                México
+              </span>
+            </div>
+            <div class="fila">
+              <span>Asociación</span>
+              <span>
+                <img class="mini-img" src="https://i.ibb.co/yJsnBhR/concacaf.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                CONCACAF
+              </span>
+            </div>
+            <div class="fila"><span>Categoría</span><span> Primera Categoría </span></div>
+            
+        </div>
+      
+        <!-------------------------------------- CONTENIDO 01 -------------------------------------->
+
+        <div class="contenido-derecha">
+
+
+       <div class="ficha-titulo">
+              <h2>
+                <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+                <span>  Liga México </span>
+                <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+              </h2>
+        </div>
+
+         <main class="solo-texto">
+              <header class="st-header">
+                <h1> Historia </h1>
+                <p class="st-lead"> La Liga MX es la máxima categoría del fútbol profesional mexicano y una de las ligas más competitivas y populares de América. Reúne a clubes históricos con una gran tradición, aficiones apasionadas y un alto nivel de competencia, convirtiéndose en un escenario donde el talento, la intensidad y la emoción se viven en cada jornada. Su crecimiento constante y la calidad de sus equipos la han consolidado como una de las ligas más importantes del continente. </p> <br><br>
+
+                <p class="st-lead"> La Liga MX disputa dos torneos por temporada: el Torneo Apertura y el Torneo Clausura, en los que todos los clubes se enfrentan entre sí durante la fase regular para sumar puntos en la tabla de posiciones. Al finalizar esta etapa, los equipos mejor ubicados avanzan a la fase final, donde los primeros clasificados acceden directamente a la liguilla, mientras que otros disputan una ronda de repechaje o Play-In para definir los últimos cupos. A partir de ahí se juegan series de eliminación directa hasta la gran final. </p>
+              </header>
+            </main>
+
+      
+        </div>
+    </div> <br><br>
+
+    <!---------------------  TABLA PALMARES COMPETICIONES ------------------------>
+
+    <div class="gmxPalmaresContainerV8">
+
+    <div class="gmxPalmaresHeaderV8">
+        <div>Temporada</div>
+        <div>Campeón</div>
+        <div>Subcampeón</div>
+        <div>Semifinalista</div>
+        <div>Semifinalista</div>
+    </div>
+    
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-2026-2027/liga-mexico-apertura.html" class="gmxSeasonLinkV8">
+                2026 Apertura
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               -
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               -
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               -
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               -
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2026 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/6RHQgS4n/mexico-cruzazul.png" class="gmxTeamLogoV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                PUMAS
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+               	Guadalajara
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2025 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/svmpSddm/mexico-toluca.png" class="gmxTeamLogoV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2025 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/svmpSddm/mexico-toluca.png" class="gmxTeamLogoV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2024 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/FbK3dvxb/mexico-america.png" class="gmxTeamLogoV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                San Luis
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2024 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/FbK3dvxb/mexico-america.png" class="gmxTeamLogoV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+               	Guadalajara
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2023 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/FbK3dvxb/mexico-america.png" class="gmxTeamLogoV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                San Luis
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                PUMAS
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2023 Clausura 
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/Csswd427/mexico-tigres.png" class="gmxTeamLogoV8">
+                Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+               	Guadalajara
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2022 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/pjwhsCkr/mexico-pachuca.png" class="gmxTeamLogoV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2022 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/atlas.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/3mvDQ1d1/mexico-atlas.png" class="gmxTeamLogoV8">
+                Atlas
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               Tigres
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2021 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/atlas.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/3mvDQ1d1/mexico-atlas.png" class="gmxTeamLogoV8">
+                Atlas
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/leon.html" class="gmxTeamLinkV8">
+                León
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                PUMAS
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               Tigres
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2021 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/6RHQgS4n/mexico-cruzazul.png" class="gmxTeamLogoV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Puebla
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                Pachuca
+            </a>
+        </div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2020 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/leon.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wFcMwFYN/mexico-leon.png" class="gmxTeamLogoV8">
+                León
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                PUMAS
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+               	Guadalajara
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2020 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Suspendido por COVID-19
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2019 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/9H4LGLQM/mexico-monterrey.png" class="gmxTeamLogoV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Morelia
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2019 Clausura 
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/Csswd427/mexico-tigres.png" class="gmxTeamLogoV8">
+                Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/leon.html" class="gmxTeamLinkV8">
+                León
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+    </div>
+    
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2018 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/FbK3dvxb/mexico-america.png" class="gmxTeamLogoV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                PUMAS
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2018 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/fdMNTjK3/mexico-santoslaguna.png" class="gmxTeamLogoV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               	Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2017 Apertura 
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/Csswd427/mexico-tigres.png" class="gmxTeamLogoV8">
+                Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               	Morelia
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2017 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/Y4cr09vM/mexico-guadalajara.png" class="gmxTeamLogoV8">
+                Guadalajara
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Tijuana
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2016 Apertura 
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/Csswd427/mexico-tigres.png" class="gmxTeamLogoV8">
+                Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Necaxa
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/leon.html" class="gmxTeamLinkV8">
+                León
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2016 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/pjwhsCkr/mexico-pachuca.png" class="gmxTeamLogoV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/leon.html" class="gmxTeamLinkV8">
+                León
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2015 Apertura 
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/jZ3q7BBs/mexico-pumas.png" class="gmxTeamLogoV8">
+                PUMAS
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Toluca
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2015 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/dYjJfWR/mexico-queretaro.png" class="gmxTeamLogoV8">
+                Querétaro
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+               	Guadalajara
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2014 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/FbK3dvxb/mexico-america.png" class="gmxTeamLogoV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Toluca
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2014 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/leon.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wFcMwFYN/mexico-leon.png" class="gmxTeamLogoV8">
+                León
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+               Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Santos Laguna
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2013 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/leon.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wFcMwFYN/mexico-leon.png" class="gmxTeamLogoV8">
+                León
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Toluca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Santos Laguna
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2013 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/FbK3dvxb/mexico-america.png" class="gmxTeamLogoV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Santos Laguna
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2012 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/svmpSddm/mexico-toluca.png" class="gmxTeamLogoV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                	Tijuana
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/leon.html" class="gmxTeamLinkV8">
+               León
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2012 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/fdMNTjK3/mexico-santoslaguna.png" class="gmxTeamLogoV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               Tigres
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2011 Apertura 
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/Csswd427/mexico-tigres.png" class="gmxTeamLogoV8">
+                Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Querétaro
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Morelia
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2011 Clausura 
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/jZ3q7BBs/mexico-pumas.png" class="gmxTeamLogoV8">
+                PUMAS
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/atlas.html" class="gmxTeamLinkV8">
+                Morelia
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+                Guadalajara
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2010 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/9H4LGLQM/mexico-monterrey.png" class="gmxTeamLogoV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                PUMAS
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2010 Bicentenario
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/svmpSddm/mexico-toluca.png" class="gmxTeamLogoV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Morelia
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+               Pachuca
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2009 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/9H4LGLQM/mexico-monterrey.png" class="gmxTeamLogoV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Morelia
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Toluca
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2009 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/pjwhsCkr/mexico-pachuca.png" class="gmxTeamLogoV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                PUMAS
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Indios
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Puebla
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2008 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/svmpSddm/mexico-toluca.png" class="gmxTeamLogoV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Atlante
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2008 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/fdMNTjK3/mexico-santoslaguna.png" class="gmxTeamLogoV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                San Luis
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2007 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/ZzJMQz6n/mexico-atlante.png" class="gmxTeamLogoV8">
+                Atlante
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                PUMAS
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+                Guadalajara
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Santos Laguna
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2007 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/pjwhsCkr/mexico-pachuca.png" class="gmxTeamLogoV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+               América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+               Guadalajara
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2006 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/Y4cr09vM/mexico-guadalajara.png" class="gmxTeamLogoV8">
+                Guadalajara
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+               Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+               América
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2006 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/pjwhsCkr/mexico-pachuca.png" class="gmxTeamLogoV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                San Luis
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+               Guadalajara
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Toluca
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2005 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/9H4LGLQM/mexico-monterrey.png" class="gmxTeamLogoV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+               Pachuca
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2005 Clausura
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/FbK3dvxb/mexico-america.png" class="gmxTeamLogoV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Tecos UAG
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Morelia
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2004 Apertura 
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/jZ3q7BBs/mexico-pumas.png" class="gmxTeamLogoV8">
+                PUMAS
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Atlante
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/atlas.html" class="gmxTeamLinkV8">
+                Atlas
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2004 Clausura 
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/jZ3q7BBs/mexico-pumas.png" class="gmxTeamLogoV8">
+                PUMAS
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+                Guadalajara
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2003 Apertura 
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/Csswd427/mexico-tigres.png" class="gmxTeamLogoV8">
+                Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Atlante
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2003 Clausura 
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/9H4LGLQM/mexico-monterrey.png" class="gmxTeamLogoV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Morelia
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Veracruz
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+                Tigres
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2002 Apertura
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/svmpSddm/mexico-toluca.png" class="gmxTeamLogoV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Morelia
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                PUMAS
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2002 Torneo Verano
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/FbK3dvxb/mexico-america.png" class="gmxTeamLogoV8">
+                América
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Necaxa
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                PUMAS
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2001 Torneo Invierno
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/pjwhsCkr/mexico-pachuca.png" class="gmxTeamLogoV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+                Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                Cruz Azul
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2001 Torneo Verano
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/fdMNTjK3/mexico-santoslaguna.png" class="gmxTeamLogoV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Puebla
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                América
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2000 Torneo Invierno
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/tTJZxKwB/mexico-morelia.png" class="gmxTeamLogoV8">
+                Morelia
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/atlas.html" class="gmxTeamLinkV8">
+                Atlas
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Santos Laguna
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2000 Torneo Verano
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/svmpSddm/mexico-toluca.png" class="gmxTeamLogoV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+                Guadalajara
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                PUMAS
+            </a>
+        </div>
+    </div>
+
+</div> <br><br>
+
+    <div class="ficha-titulo1">
+      <h2>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+        <span> Palmarés </span>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+      </h2>
+    </div>
+
+    <div class="gmxPalmaresContainerMini">
+
+    <div class="gmxPalmaresHeaderV8">
+        <div>Títulos</div>
+        <div>Club</div>
+        <div>Ultimo año campeonato</div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                16
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/america.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/FbK3dvxb/mexico-america.png" class="gmxTeamLogoV8">
+                América	
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2024
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                12
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/guadalajara.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/Y4cr09vM/mexico-guadalajara.png" class="gmxTeamLogoV8">
+                Guadalajara	
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2017
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                12
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Toluca
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2025
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                10
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/cruz-azul.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/6RHQgS4n/mexico-cruzazul.png" class="gmxTeamLogoV8">
+                Cruz Azul	
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2026
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                8
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/leon.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wFcMwFYN/mexico-leon.png" class="gmxTeamLogoV8">
+                León
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2020
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                8
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/Csswd427/mexico-tigres.png" class="gmxTeamLogoV8">
+                Tigres
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2023
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                7
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pumas.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/jZ3q7BBs/mexico-pumas.png" class="gmxTeamLogoV8">
+                PUMAS
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2023
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                7
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/pachuca.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/pjwhsCkr/mexico-pachuca.png" class="gmxTeamLogoV8">
+                Pachuca
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2022
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                6
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Santos Laguna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2018
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                5
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/monterrey.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/9H4LGLQM/mexico-monterrey.png" class="gmxTeamLogoV8">
+                Monterrey
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2019
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                3
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Atlante
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2007
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                3
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Necaxa
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1998
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                3
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/atlas.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/3mvDQ1d1/mexico-atlas.png" class="gmxTeamLogoV8">
+                Atlas
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2022
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Puebla	
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1990
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Zacatepec	
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1958
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Veracruz	
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1950
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                C. D. Oro	
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1963
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Monarcas Morelia
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2000
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                R. C. España	
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1945
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Tecos F. C.	
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1994
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Asturias	
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1944
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Tampico	
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1953
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                C. D. Marte	
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1954
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Tijuana	
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2012
+            </div>
+        </div>
+    </div>
+
+
+</div> <br><br>
+
+    
+
+
+
+    
+
+
+    
+
+  <!-------------------------------------- FOOTER  -------------------------------------->
+
+  <footer class="galaxy-footer">
+    <!-- Franja superior -->
+    <div class="gf-top-banner">
+      <a href="https://grafizmultiweb.github.io/wiki-grafiz/" class="gf-logo-link">
+        <img src="https://i.ibb.co/VWW634q7/grafiz-wikigrafiz-logo.png" alt="Wiki Fútbol" class="gf-logo">
+      </a>
+    </div>
+  
+    <!-- Contenido principal -->
+    <div class="gf-main">
+      
+      <!-- Logo + Descripción -->
+      <div class="gf-section gf-about">
+        <img src="img/icono.png" alt="logo" class="gf-logo"> <br>
+        <p class="gf-text">
+          Bienvenido a Grafiz Fútbol, un espacio donde encontrarás ilustraciones personalizadas de equipos, junto con información detallada, estadísticas y noticias. Todo del fútbol reunido en un solo lugar.
+        </p>
+      </div>
+  
+
+      <!-- Enlaces útiles -->
+      <div class="gf-section gf-links">
+        <h3 class="gf-title">Explora</h3>
+        <ul>
+          <li><a href="#" class="gf-link">Inicio</a></li>
+          <li><a href="https://grafizmultiweb.github.io/wiki-grafiz/sobre-nosotros.html" class="gf-link">Sobre Nosotros</a></li>
+          <li><a href="https://grafizmultiweb.github.io/grafiz-multiweb/servicios.html" class="gf-link">Servicios</a></li>
+          <li><a href="https://grafizmultiweb.github.io/MiPortafolio-FelipePulido/" class="gf-link">Portafolio</a></li>
+          <li><a href="https://w.app/1hp6qi" class="gf-link">Contacto</a></li>
+        </ul>
+      </div>
+  
+      <!-- Proyectos recientes -->
+      <div class="gf-section gf-projects">
+        <h3 class="gf-title">Canales</h3>
+        <a href="https://grafizmultiweb.github.io/grafiz-multiweb/" class="gf-project">
+          <img src="https://i.ibb.co/6RhNnbF6/grafiz-logo.png" alt="p1" class="gf-thumb">
+          <span>Grafiz MultiWeb</span>
+        </a>
+        <a href="https://grafizmultiweb.github.io/grafizfutbol/" class="gf-project">
+          <img src="https://i.ibb.co/9HbBxjym/grafiz-grafizfutbol-logo.png" alt="p2" class="gf-thumb">
+          <span>Grafiz Futbol</span>
+        </a>
+        <a href="https://grafizmultiweb.github.io/grafizcomics/" class="gf-project">
+          <img src="https://i.ibb.co/0yrmDskn/grafiz-grafizcomics-logo.png" alt="p3" class="gf-thumb">
+          <span>Grafiz Comics</span>
+        </a>
+      </div>
+    </div>
+
+  
+    <!-- Redes sociales --> 
+    <div class="gf-social">
+      <a href="https://www.instagram.com/grafi_z?igsh=MTFzcHhmY3doZWUzOQ==" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/9kp24fX4/icono-instagram.png" alt="Instagram">
+      </a>
+      <a href="https://www.facebook.com/share/1EpBCpL2F2/" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/67rtSF2w/icono-facebook.png" alt="Facebook">
+      </a>
+      <a href="https://wa.me/573227676278" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/KxsKNTkB/icono-whatsapp.png" alt="Whatsapp">
+      </a>
+      <a href="https://www.youtube.com/channel/UC_Tm_gXBYH-zNnCLjwzZ-Nw" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/dwsq4byt/icono-youtube.png" alt="YouTube">
+      </a>
+      <a href="https://www.behance.net/felipepulido4" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/DDC1kvJB/icono-behance.png" alt="Behance">
+      </a>
+      <a href="https://www.linkedin.com/in/felipe-pulido-12807a339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/Q7Y2J1Yt/icono-linkedin.png" alt="LinkedIn">
+      </a>
+    </div>
+  
+    <!-- Derechos -->
+    <div class="gf-bottom-bar">
+      <p>© 2026 Todos los derechos reservados Grafiz MultiWeb | Felipe Pulido </p>
+    </div>
+  </footer>
+
+
+<script src="Javascript/script.js"></script>
+</body>
+</html>

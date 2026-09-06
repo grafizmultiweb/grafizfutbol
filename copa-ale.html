@@ -1,0 +1,1667 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title> Grafiz Futbol - Copa Alemania </title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="img/icono.png" rel="icon"> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+</head>
+ 
+
+<body>
+
+  <!-- PRELOADER -->
+
+
+  <div id="gmx-ultra-preloader">
+    <div class="gmx-ultra-preloader__background"></div>
+      <div class="gmx-ultra-preloader__content">
+            <div class="gmx-ultra-loader">
+                <div class="gmx-ultra-loader__orbit gmx-ultra-loader__orbit--one"></div>
+                <div class="gmx-ultra-loader__orbit gmx-ultra-loader__orbit--two"></div>
+                <div class="gmx-ultra-loader__particles">
+                    <span></span>
+                </div>
+                <div class="gmx-ultra-loader__logo">
+                    <img
+                        src="https://i.ibb.co/Lhxp4HYD/icono.png"
+                        alt="Logo"
+                    >
+                </div>
+            </div>
+        <div class="gmx-ultra-loader__text">
+          <span>CARGANDO</span>
+          <div class="gmx-ultra-loader__dots">
+              <i></i>
+              <i></i>
+              <i></i>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+  <!-------------------------------------- MENU  -------------------------------------->
+
+ <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="https://grafizmultiweb.github.io/grafizfutbol/index.html">
+            <img src="img/icono.png" alt="wikilogo" > 
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    EXPLORA
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/index.html">Inicio</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/portadas.html">Portadas</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/blog.html">Blog</a></li>
+                </ul>
+            </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        LIGAS
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-esp.html">La Liga</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ale.html">Bundesliga</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ing.html">Premier League</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-fra.html">Ligue 1</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ita.html">Serie A</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-uefa.html">Ligas UEFA</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga.conmebol.html">Ligas CONMEBOL</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-concacaf.html">Ligas CONCACAF</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-afc.html">Ligas AFC</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-caf.html">Ligas CAF</a></li>
+                        <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/liga-ofc.html">Ligas OFC</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    COPAS
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-esp.html">Copa del Rey</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ale.html">DFB Pokal</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ing.html">FA CUP</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ing-2.html">Carabao Cup</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-fra.html">Coupé de France</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ita.html">Coppa Italia</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-uefa.html">Copas UEFA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-conmebol.html">Copas CONMEBOL</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-concacaf.html">Copas CONCACAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-afc.html">Copas AFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-caf.html">Copas CAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-ofc.html">Copas OFC</a></li>
+                  </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    SUPERCOPAS
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-esp.html">Super Copa ESP</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ale.html">Super Copa ALE</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ing.html">Super Copa ING</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-fra.html">Super Copa FRA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ita.html">Super Copa ITA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-uefa.html">Super Copa UEFA</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-conmebol.html">Super Copa CONMEBOL</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-concacaf.html">Super Copa CONCACAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-afc.html">Super Copa AFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-caf.html">Super Copa CAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-ofc.html">Super Copa OFC</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    INTERNACIONAL
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-league.html">Champions League</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/europa-league.html">Europa League</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/conference-league.html">Conference League</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/supercopa-europa.html">Super Copa Europa</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/libertadores.html">Libertadores</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-concacaf.html">Champions CONCACAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-afc.html">Champions AFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-caf.html">Champions CAF</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/champions-ofc.html">Champions OFC</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/mundial-clubes.html">Mundial de Clubes</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-intercontinental.html">Copa Intercontinental </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-grobal-naciones.html">Copa Grobal Naciones</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    SELECCIÓN
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eurocopa.html">Eurocopa </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/nations-league.html">Nations League UEFA </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-america.html">Copa America </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-oro.html">Copa Oro  </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-africana-naciones.html">Copa Africana Naciones</a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-asiatica.html">Copa Asiatica </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/copa-oceania.html">Copa OFC </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eliminatorias-mundial.html">Copa Mundial </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/eliminatorias-mundial.html">Eliminatorias Mundial </a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Otros...
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/temporadas.html">TEMPORADAS </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/premios.html">PREMIOS </a></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/fichajes.html">FICHAJES </a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="https://grafizmultiweb.github.io/grafizfutbol/uniformes.html">UNIFORMES</a></li>
+                </ul>
+              </li>
+  
+            </ul>
+            <form class="d-flex" role="search" id="searchForm">
+              <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Buscar">
+              <button class="btn btn-outline-success" type="button" onclick="redirectToPage()">Buscar</button>
+          </form>
+          <script>
+            function redirectToPage() {
+                window.location.href = 'https://grafizmultiweb.github.io/grafizfutbol/buscador.html';
+            }
+            document.getElementById('searchForm').addEventListener('click', function() {
+                window.location.href = 'https://grafizmultiweb.github.io/grafizfutbol/buscador.html';
+            });
+        </script>
+        </div>
+    </div>
+   </nav> <br>
+
+  <div class="fondo">
+    
+    <div class="layout-wrapper">
+
+        <!-------------------------------------- CONTENIDO-TABLA -------------------------------------->
+        <div class="tabla-container1">
+            <div class="bloque-title"> DFB-POKAL </div>
+      
+            <img class="imagen-superior" src="https://i.ibb.co/dwZQd0LD/alemania-copa.png" alt="imagen">
+  
+            <div class="bloque-title">Datos</div>
+            <div class="fila">
+              <span>Sede</span>
+              <span>
+                <img class="mini-img" src="https://i.ibb.co/Wy2M3KK/alemania.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                Alemania
+              </span>
+            </div>
+            <div class="fila">
+              <span>Asociación</span>
+              <span>
+                <img class="mini-img" src="https://i.postimg.cc/XJZx0mFw/uefa.png" alt="icono" style="margin-right:4px; vertical-align:middle;">
+                UEFA
+              </span>
+            </div>
+            <div class="fila"><span>Categoría</span><span> Todas las Categorías  </span></div>
+            
+        </div>
+      
+        <!-------------------------------------- CONTENIDO 01 -------------------------------------->
+
+        <div class="contenido-derecha">
+
+
+       <div class="ficha-titulo">
+              <h2>
+                <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+                <span>  Copa Alemania </span>
+                <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+              </h2>
+        </div>
+
+         <main class="solo-texto">
+              <header class="st-header">
+                <h1> Historia </h1>
+                <p class="st-lead"> La Copa de Alemania, oficialmente conocida como DFB-Pokal, es el principal torneo de copa del fútbol alemán y una de las competiciones más tradicionales y emocionantes del país. Reúne a clubes de diferentes categorías del fútbol alemán, desde grandes equipos de la Bundesliga hasta conjuntos de divisiones inferiores, creando un escenario donde la historia, la pasión, la competitividad y las sorpresas están presentes durante todo el torneo. </p> <br><br>
+
+                <p class="st-lead"> La DFB-Pokal se disputa mediante un sistema de eliminación directa, en el que los equipos se enfrentan en partidos a partido único en las primeras rondas. El ganador de cada encuentro avanza a la siguiente fase hasta llegar a la gran final, donde los dos últimos clubes compiten por el título. El equipo que se consagra campeón obtiene además una plaza para disputar la UEFA Europa League, convirtiendo a la Copa de Alemania en uno de los trofeos más importantes del fútbol germano. </p>
+              </header>
+            </main>
+
+      
+        </div>
+    </div> <br><br>
+
+    <!---------------------  TABLA PALMARES COMPETICIONES ------------------------>
+
+    <div class="gmxPalmaresContainerV8">
+
+    <div class="gmxPalmaresHeaderV8">
+        <div>Temporada</div>
+        <div>Campeón</div>
+        <div>Subcampeón</div>
+        <div>Semifinalistas</div>
+    </div>
+    
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-2026-2027/copa-alemania.html" class="gmxSeasonLinkV8">
+                2026-2027
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               -
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               -
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               -
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-2/tigres.html" class="gmxTeamLinkV8">
+               -
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2025-2026
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/stuttgart.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wZ7KfPnR/alemania-stuttgart.png" class="gmxTeamLogoV8">
+                Stuttgart
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayer_leverkusen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/RpnZ6cXJ/alemania-bayerleverkusen.png" class="gmxTeamLogoV8">
+                Bayer Leverkusen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/friburgo.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/fdGfPVRr/alemania-friburgo.png" class="gmxTeamLogoV8">
+                Friburgo
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2024-2025
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/stuttgart.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wZ7KfPnR/alemania-stuttgart.png" class="gmxTeamLogoV8">
+                Stuttgart
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/35Z859h0/alemania-arminiabielefeld.png" class="gmxTeamLogoV8">
+                Arminia Bielefeld
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayer_leverkusen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/RpnZ6cXJ/alemania-bayerleverkusen.png" class="gmxTeamLogoV8">
+                Bayer Leverkusen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/leipzig.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/tTgvm3Rr/alemania-leipzig.png" class="gmxTeamLogoV8">
+                RB Leipzig 
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2023-2024
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayer_leverkusen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/RpnZ6cXJ/alemania-bayerleverkusen.png" class="gmxTeamLogoV8">
+                Bayer Leverkusen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/svdkPVvj/alemania-kaiserslautern.png" class="gmxTeamLogoV8">
+                Kaiserslautern
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/SDrqFh4H/alemania-fortunadusseldorf.png" class="gmxTeamLogoV8">
+                Fortuna Düsseldorf
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/1fWJ7WVn/alemania-saarbrucken.png" class="gmxTeamLogoV8">
+                Saarbrücken
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2022-2023
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/leipzig.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/tTgvm3Rr/alemania-leipzig.png" class="gmxTeamLogoV8">
+                RB Leipzig 
+            </a>
+        </div>
+         <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/eintracht_francfort.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wNQHF1t5/alemania-eintrachtfrankfurt.png" class="gmxTeamLogoV8">
+               Eintracht Fráncfort
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/friburgo.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/fdGfPVRr/alemania-friburgo.png" class="gmxTeamLogoV8">
+                Friburgo
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/stuttgart.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wZ7KfPnR/alemania-stuttgart.png" class="gmxTeamLogoV8">
+                Stuttgart
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2021-2022
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/leipzig.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/tTgvm3Rr/alemania-leipzig.png" class="gmxTeamLogoV8">
+                RB Leipzig 
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/friburgo.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/fdGfPVRr/alemania-friburgo.png" class="gmxTeamLogoV8">
+                Friburgo
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/SDjhNgnK/alemania-hamburgo.png" class="gmxTeamLogoV8">
+                Hamburgo
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/union-berlin.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/79fPjbN/alemania-unionberlin.png" class="gmxTeamLogoV8">
+                Unión Berlín
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2020-2021
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/borussia_dortmund.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/N6sFrPZP/alemania-bvb.png" class="gmxTeamLogoV8">
+               Borussia Dortmund
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/leipzig.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/tTgvm3Rr/alemania-leipzig.png" class="gmxTeamLogoV8">
+                RB Leipzig 
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/27J4cpkn/alemania-holsteinkiel.png" class="gmxTeamLogoV8">
+                Holstein Kiel
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/leipzig.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/tTgvm3Rr/alemania-leipzig.png" class="gmxTeamLogoV8">
+                RB Leipzig 
+            </a>
+        </div>
+    </div>
+    
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2019-2020
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayer_leverkusen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/RpnZ6cXJ/alemania-bayerleverkusen.png" class="gmxTeamLogoV8">
+                Bayer Leverkusen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/1fWJ7WVn/alemania-saarbrucken.png" class="gmxTeamLogoV8">
+                Saarbrücken
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/eintracht_francfort.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wNQHF1t5/alemania-eintrachtfrankfurt.png" class="gmxTeamLogoV8">
+               Eintracht Fráncfort
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2018-2019
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/leipzig.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/tTgvm3Rr/alemania-leipzig.png" class="gmxTeamLogoV8">
+                RB Leipzig 
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/SDjhNgnK/alemania-hamburgo.png" class="gmxTeamLogoV8">
+                Hamburgo
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/weder_bremen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/2YW8rvby/alemania-wederbremen.png" class="gmxTeamLogoV8">
+                Werder Bremen
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2017-2018
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/eintracht_francfort.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wNQHF1t5/alemania-eintrachtfrankfurt.png" class="gmxTeamLogoV8">
+               Eintracht Fráncfort
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayer_leverkusen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/RpnZ6cXJ/alemania-bayerleverkusen.png" class="gmxTeamLogoV8">
+                Bayer Leverkusen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/5NGy4gY/alemania-schalke04.png" class="gmxTeamLogoV8">
+                Schalke 04
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2016-2017
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/borussia_dortmund.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/N6sFrPZP/alemania-bvb.png" class="gmxTeamLogoV8">
+               Borussia Dortmund
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/eintracht_francfort.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wNQHF1t5/alemania-eintrachtfrankfurt.png" class="gmxTeamLogoV8">
+               Eintracht Fráncfort
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/b_monchengladbach.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wrQ64FMg/alemania-borussiamonchengladbach.png" class="gmxTeamLogoV8">
+                B. Mönchengladbach
+            </a>
+        </div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2015-2016
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/borussia_dortmund.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/N6sFrPZP/alemania-bvb.png" class="gmxTeamLogoV8">
+               Borussia Dortmund
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/hertha-berlin.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wr3byY88/alemania-herthaberlin.png" class="gmxTeamLogoV8">
+                Hertha Berlín
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/weder_bremen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/2YW8rvby/alemania-wederbremen.png" class="gmxTeamLogoV8">
+                Weder Bremen
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2014-2015
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/wolfsburgo.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/XfN2VjHD/alemania-wolfburgo.png" class="gmxTeamLogoV8">
+                Wolfsburgo
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/borussia_dortmund.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/N6sFrPZP/alemania-bvb.png" class="gmxTeamLogoV8">
+               Borussia Dortmund
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/35Z859h0/alemania-arminiabielefeld.png" class="gmxTeamLogoV8">
+                Arminia Bielefeld
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2013-2014
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/borussia_dortmund.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/N6sFrPZP/alemania-bvb.png" class="gmxTeamLogoV8">
+               Borussia Dortmund
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/svdkPVvj/alemania-kaiserslautern.png" class="gmxTeamLogoV8">
+                Kaiserslautern
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/wolfburgo.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/XfN2VjHD/alemania-wolfburgo.png" class="gmxTeamLogoV8">
+                Wolfsburgo
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2012-2013
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/stuttgart.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wZ7KfPnR/alemania-stuttgart.png" class="gmxTeamLogoV8">
+                Stuttgart
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/wolfburgo.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/XfN2VjHD/alemania-wolfburgo.png" class="gmxTeamLogoV8">
+                Wolfsburgo
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/friburgo.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/fdGfPVRr/alemania-friburgo.png" class="gmxTeamLogoV8">
+                Friburgo
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2011-2012
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/borussia_dortmund.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/N6sFrPZP/alemania-bvb.png" class="gmxTeamLogoV8">
+               Borussia Dortmund
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/tpBV9xmB/alemania-greutherfurth.png" class="gmxTeamLogoV8">
+                 Greuther Fürth
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/b_monchengladbach.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wrQ64FMg/alemania-borussiamonchengladbach.png" class="gmxTeamLogoV8">
+                B. Mönchengladbach
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2010-2011
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/5NGy4gY/alemania-schalke04.png" class="gmxTeamLogoV8">
+                Schalke 04
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/bR7JGy8g/alemania-duisburgo.png" class="gmxTeamLogoV8">
+                MSV Duisburg
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/rRmYdG8c/alemania-energie-cottbus.png" class="gmxTeamLogoV8">
+                 Energie Cottbus
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2009-2010
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/weder_bremen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/2YW8rvby/alemania-wederbremen.png" class="gmxTeamLogoV8">
+                Werder Bremen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/5NGy4gY/alemania-schalke04.png" class="gmxTeamLogoV8">
+                Schalke 04
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/augsburg.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/Cpt0FMHv/alemania-augsburgo.png" class="gmxTeamLogoV8">
+                Augsburg
+            </a>
+        </div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2008-2009
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/weder_bremen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/2YW8rvby/alemania-wederbremen.png" class="gmxTeamLogoV8">
+                Werder Bremen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayer_leverkusen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/RpnZ6cXJ/alemania-bayerleverkusen.png" class="gmxTeamLogoV8">
+                Bayer Leverkusen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/SDjhNgnK/alemania-hamburgo.png" class="gmxTeamLogoV8">
+                Hamburgo
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/mainz-05.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/MDcNxMCr/alemania-mainz05.png" class="gmxTeamLogoV8">
+                Mainz 05
+            </a>
+        </div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2007-2008
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/borussia_dortmund.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/N6sFrPZP/alemania-bvb.png" class="gmxTeamLogoV8">
+               Borussia Dortmund
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/wolfburgo.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/XfN2VjHD/alemania-wolfburgo.png" class="gmxTeamLogoV8">
+                Wolfsburgo
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/rGRgvGCV/alemania-carlzeissjena.png" class="gmxTeamLogoV8">
+                Carl Zeiss Jena
+            </div>
+        </div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2006-2007
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/ZRgbRWrc/alemania-nuremberg.png" class="gmxTeamLogoV8">
+                Nürnberg
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/stuttgart.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wZ7KfPnR/alemania-stuttgart.png" class="gmxTeamLogoV8">
+                Stuttgart
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/eintracht_francfort.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wNQHF1t5/alemania-eintrachtfrankfurt.png" class="gmxTeamLogoV8">
+               Eintracht Fráncfort
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/wolfburgo.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/XfN2VjHD/alemania-wolfburgo.png" class="gmxTeamLogoV8">
+                Wolfsburgo
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2005-2006
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/eintracht_francfort.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wNQHF1t5/alemania-eintrachtfrankfurt.png" class="gmxTeamLogoV8">
+               Eintracht Fráncfort
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/hxHGcycx/alemania-sanpauli.png" class="gmxTeamLogoV8">
+                St. Pauli
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/35Z859h0/alemania-arminiabielefeld.png" class="gmxTeamLogoV8">
+                Arminia Bielefeld
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2004-2005
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/5NGy4gY/alemania-schalke04.png" class="gmxTeamLogoV8">
+                Schalke 04
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/weder_bremen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/2YW8rvby/alemania-wederbremen.png" class="gmxTeamLogoV8">
+                Werder Bremen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/35Z859h0/alemania-arminiabielefeld.png" class="gmxTeamLogoV8">
+                Arminia Bielefeld
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2003-2004
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/weder_bremen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/2YW8rvby/alemania-wederbremen.png" class="gmxTeamLogoV8">
+                Werder Bremen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/B5JX7nhw/alemania-alemanniaaachen.png" class="gmxTeamLogoV8">
+                Alemannia Aachen
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/3mc9dJ0s/alemania-lubeck.png" class="gmxTeamLogoV8">
+                VfB Lubeck
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/b_monchengladbach.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wrQ64FMg/alemania-borussiamonchengladbach.png" class="gmxTeamLogoV8">
+                B. Mönchengladbach
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2002-2003
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/svdkPVvj/alemania-kaiserslautern.png" class="gmxTeamLogoV8">
+                Kaiserslautern
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/weder_bremen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/2YW8rvby/alemania-wederbremen.png" class="gmxTeamLogoV8">
+                Werder Bremen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayer_leverkusen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/RpnZ6cXJ/alemania-bayerleverkusen.png" class="gmxTeamLogoV8">
+                Bayer Leverkusen
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2001-2002
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/5NGy4gY/alemania-schalke04.png" class="gmxTeamLogoV8">
+                Schalke 04
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayer_leverkusen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/RpnZ6cXJ/alemania-bayerleverkusen.png" class="gmxTeamLogoV8">
+                Bayer Leverkusen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/colonia.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/zhfG1sVm/alemania-colonia.png" class="gmxTeamLogoV8">
+                Colonia
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                Bayern Munich
+            </a>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxSeasonV8">
+            2000-2001
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                <img src="https://i.ibb.co/5NGy4gY/alemania-schalke04.png" class="gmxTeamLogoV8">
+                Schalke 04
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/union-berlin.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/79fPjbN/alemania-unionberlin.png" class="gmxTeamLogoV8">
+                Unión Berlín
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/stuttgart.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wZ7KfPnR/alemania-stuttgart.png" class="gmxTeamLogoV8">
+                Stuttgart
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/b_monchengladbach.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wrQ64FMg/alemania-borussiamonchengladbach.png" class="gmxTeamLogoV8">
+                B. Mönchengladbach
+            </a>
+        </div>
+    </div>
+
+</div> <br><br>
+
+    <div class="ficha-titulo1">
+      <h2>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono izquierda" class="titulo-icono">
+        <span> Palmarés </span>
+        <img src="https://i.postimg.cc/Qdc84ywy/balon-blanco.png" alt="icono derecha" class="titulo-icono">
+      </h2>
+    </div>
+
+    <div class="gmxPalmaresContainerMini">
+
+    <div class="gmxPalmaresHeaderV8">
+        <div>Títulos</div>
+        <div>Club</div>
+        <div>Ultimo año campeonato</div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                21
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayern_munich.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/gMYpV2N1/alemania-bayernmunich.png" class="gmxTeamLogoV8">
+                 Bayern Munich
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2026
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                6
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/weder_bremen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/2YW8rvby/alemania-wederbremen.png" class="gmxTeamLogoV8">
+                Werder Bremen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2009
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                5
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Kaiserslautern
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2011
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                5
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/borussia_dortmund.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/N6sFrPZP/alemania-bvb.png" class="gmxTeamLogoV8">
+                Borussia Dortmund
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2021
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                5
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/eintracht_francfort.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wNQHF1t5/alemania-eintrachtfrankfurt.png" class="gmxTeamLogoV8">
+                Eintracht Fráncfort
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2018
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                4
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/colonia.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/zhfG1sVm/alemania-colonia.png" class="gmxTeamLogoV8">
+                Colonia
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1983
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                4
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/stuttgart.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wZ7KfPnR/alemania-stuttgart.png" class="gmxTeamLogoV8">
+                Stuttgart
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2025
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                4
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Núremberg
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2007
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                3
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Hamburgo
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1987
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                3
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/b_monchengladbach.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/wrQ64FMg/alemania-borussiamonchengladbach.png" class="gmxTeamLogoV8">
+                B. Mönchengladbach	
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1995
+            </div>
+        </div>
+    </div>
+
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                Fortuna Düsseldorf
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1980
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Kaiserslautern
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1996
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/bayer_leverkusen.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/RpnZ6cXJ/alemania-bayerleverkusen.png" class="gmxTeamLogoV8">
+                Bayer Leverkusen
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2024
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/leipzig.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/tTgvm3Rr/alemania-leipzig.png" class="gmxTeamLogoV8">
+                RB Leipzig
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2023
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Karlsruher SC
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1956
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+               Dresdner SC
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1941
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+              TSV 1860 Múnich
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1964
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <a href="https://grafizmultiweb.github.io/grafizfutbol-clubes-1/wolfburgo.html" class="gmxTeamLinkV8">
+                <img src="https://i.ibb.co/XfN2VjHD/alemania-wolfburgo.png" class="gmxTeamLogoV8">
+                Wolfsburgo
+            </a>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                2015
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+              Rot-Weiss Essen
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1953
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+              Rapid Viena
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1938
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+              Bayer Uerdingen
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1985
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+              First Vienna
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1943
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+              Hannover 96
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1992
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+              Lokomotive Leipzig	
+
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1936
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+              Kickers Offenbach
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1970
+            </div>
+        </div>
+    </div>
+
+    <div class="gmxPalmaresRowV8">
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+              Schwarz-Weiss Essen
+            </div>
+        </div>
+        <div class="gmxTeamCellV8">
+            <div class="gmxTeamTextV8">
+                1959
+            </div>
+        </div>
+    </div>
+
+
+</div> <br><br>
+
+    
+
+
+
+    
+
+
+    
+
+  <!-------------------------------------- FOOTER  -------------------------------------->
+
+  <footer class="galaxy-footer">
+    <!-- Franja superior -->
+    <div class="gf-top-banner">
+      <a href="https://grafizmultiweb.github.io/wiki-grafiz/" class="gf-logo-link">
+        <img src="https://i.ibb.co/VWW634q7/grafiz-wikigrafiz-logo.png" alt="Wiki Fútbol" class="gf-logo">
+      </a>
+    </div>
+  
+    <!-- Contenido principal -->
+    <div class="gf-main">
+      
+      <!-- Logo + Descripción -->
+      <div class="gf-section gf-about">
+        <img src="img/icono.png" alt="logo" class="gf-logo"> <br>
+        <p class="gf-text">
+          Bienvenido a Grafiz Fútbol, un espacio donde encontrarás ilustraciones personalizadas de equipos, junto con información detallada, estadísticas y noticias. Todo del fútbol reunido en un solo lugar.
+        </p>
+      </div>
+  
+
+      <!-- Enlaces útiles -->
+      <div class="gf-section gf-links">
+        <h3 class="gf-title">Explora</h3>
+        <ul>
+          <li><a href="https://grafizmultiweb.github.io/grafizfutbol/index.html" class="gf-link">Inicio</a></li>
+          <li><a href="https://grafizmultiweb.github.io/wiki-grafiz/sobre-nosotros.html" class="gf-link">Sobre Nosotros</a></li>
+          <li><a href="https://grafizmultiweb.github.io/grafiz-multiweb/servicios.html" class="gf-link">Servicios</a></li>
+          <li><a href="https://grafizmultiweb.github.io/MiPortafolio-FelipePulido/" class="gf-link">Portafolio</a></li>
+          <li><a href="https://wa.me/573227676278" class="gf-link">Contacto</a></li>
+        </ul>
+      </div>
+  
+      <!-- Proyectos recientes -->
+      <div class="gf-section gf-projects">
+        <h3 class="gf-title">Canales</h3>
+        <a href="https://grafizmultiweb.github.io/grafiz-multiweb/" class="gf-project">
+          <img src="https://i.ibb.co/6RhNnbF6/grafiz-logo.png" alt="p1" class="gf-thumb">
+          <span>Grafiz MultiWeb</span>
+        </a>
+        <a href="https://grafizmultiweb.github.io/grafizfutbol/" class="gf-project">
+          <img src="https://i.ibb.co/9HbBxjym/grafiz-grafizfutbol-logo.png" alt="p2" class="gf-thumb">
+          <span>Grafiz Futbol</span>
+        </a>
+        <a href="https://grafizmultiweb.github.io/grafizcomics/" class="gf-project">
+          <img src="https://i.ibb.co/0yrmDskn/grafiz-grafizcomics-logo.png" alt="p3" class="gf-thumb">
+          <span>Grafiz Comics</span>
+        </a>
+      </div>
+    </div>
+
+  
+    <!-- Redes sociales --> 
+    <div class="gf-social">
+      <a href="https://www.instagram.com/grafi_z?igsh=MTFzcHhmY3doZWUzOQ==" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/9kp24fX4/icono-instagram.png" alt="Instagram">
+      </a>
+      <a href="https://www.facebook.com/share/1EpBCpL2F2/" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/67rtSF2w/icono-facebook.png" alt="Facebook">
+      </a>
+      <a href="https://wa.me/573227676278" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/KxsKNTkB/icono-whatsapp.png" alt="Whatsapp">
+      </a>
+      <a href="https://www.youtube.com/channel/UC_Tm_gXBYH-zNnCLjwzZ-Nw" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/dwsq4byt/icono-youtube.png" alt="YouTube">
+      </a>
+      <a href="https://www.behance.net/felipepulido4" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/DDC1kvJB/icono-behance.png" alt="Behance">
+      </a>
+      <a href="https://www.linkedin.com/in/felipe-pulido-12807a339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="gf-social-icon" target="_blank">
+        <img src="https://i.ibb.co/Q7Y2J1Yt/icono-linkedin.png" alt="LinkedIn">
+      </a>
+    </div>
+  
+    <!-- Derechos -->
+    <div class="gf-bottom-bar">
+      <p>© 2026 Todos los derechos reservados Grafiz MultiWeb | Felipe Pulido </p>
+    </div>
+  </footer>
+
+  <!-- BOTÓN VOLVER AL INICIO -->
+  <button class="nexo-regreso" id="nexoRegreso" aria-label="Volver al inicio">
+      <img src="https://i.ibb.co/h1tsxSFj/boton.png" alt="Volver arriba">
+  </button>
+
+
+<script src="Javascript/script.js"></script>
+</body>
+</html>
